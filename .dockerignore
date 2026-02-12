@@ -1,0 +1,5 @@
+node_moules
+dist
+.dockerignore
+dockerfile
+.vscode
